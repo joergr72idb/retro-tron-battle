@@ -1,5 +1,10 @@
 # Retro Tron Battle
 
+> **Made with AI:** most of this project was built together with Claude, Anthropic's AI assistant:
+> much of the code, the documentation and the texts. The idea, the testing and the decisions about
+> what goes in are mine. If you'd rather not spend your time on AI-assisted work, that's completely
+> fine - thanks for stopping by!
+
 A network lightcycle duel for real retro computers (Atari XL/XE,
 Commodore 64, Schneider/Amstrad CPC) with server-side rendering — built
 for [Classic Computing 2026](https://www.classic-computing.de/cc2026/)
